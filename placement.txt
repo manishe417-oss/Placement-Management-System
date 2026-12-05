@@ -1,0 +1,12 @@
+=== PLACEMENT POLICY v1.0 ===
+Minimum CGPA: 7.0
+Max Active Backlogs: 0
+Application Window: Open
+Coordinator: Placement Cell
+Verification Mode: Standard
+Academic Year: 2026-27
+Portal Version: 1.0
+
+=== APPLICATION FORM RULES ===
+Duplicate Roll Check: Disabled
+Form Max File Size: 2MB
