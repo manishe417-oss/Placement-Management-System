@@ -20,5 +20,5 @@ Minor Specialization: Data Engineering
 Lab Group: Batch A2
 
 === SECTION 3: PLACEMENT ELIGIBILITY ===
-Eligibility Status: Pending Verification
+Eligibility Status: Eligible for Tier-1 Drives
 Placement Drive: Not Registered
