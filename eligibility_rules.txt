@@ -1,0 +1,3 @@
+Eligibility Validation Rules:
+- Minimum CGPA >= 7.0
+- Active Backlogs == 0
