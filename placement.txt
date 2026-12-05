@@ -1,7 +1,7 @@
 === PLACEMENT POLICY v1.0 ===
 Minimum CGPA: 7.0
 Max Active Backlogs: 0
-Application Window: Open
+Application Window: Open (Round 1 - Main)
 Coordinator: Placement Cell
 Verification Mode: Standard
 Academic Year: 2026-27
