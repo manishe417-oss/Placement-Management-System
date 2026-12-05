@@ -1,6 +1,6 @@
 === SECTION 1: BASIC IDENTITY ===
 Student ID: 1DS25CS135
-Name: Manish E
+Name: Manish E (Final Year)
 Batch: 2026
 Campus: Main Engineering Block
 Advisor: Dr. Kavita Rao
@@ -11,7 +11,7 @@ Hostel: Block C - 204
 === SECTION 2: ACADEMIC PROFILE ===
 Department: Computer Science
 Semester: 7
-CGPA: 8.45
+CGPA: 8.60
 Credits Completed: 142
 Active Backlogs: 0
 Attendance: 91%
