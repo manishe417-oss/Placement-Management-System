@@ -22,3 +22,5 @@ Lab Group: Batch A2
 === SECTION 3: PLACEMENT ELIGIBILITY ===
 Eligibility Status: Eligible for Tier-1 Drives
 Placement Drive: Not Registered
+Resume Verified: Yes
+Skills: TypeScript, React, Distributed Systems
