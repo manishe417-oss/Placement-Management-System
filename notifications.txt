@@ -1,0 +1,2 @@
+Notification Channels: Email, Campus Portal Alerts
+Trigger: Shortlist & Interview Schedule
