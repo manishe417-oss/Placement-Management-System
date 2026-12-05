@@ -1,0 +1,24 @@
+=== SECTION 1: BASIC IDENTITY ===
+Student ID: 1DS25CS135
+Name: Manish E
+Batch: 2026
+Campus: Main Engineering Block
+Advisor: Dr. Kavita Rao
+Phone: +91-98000-11223
+Email: manishe417@gmail.com
+Hostel: Block C - 204
+
+=== SECTION 2: ACADEMIC PROFILE ===
+Department: Computer Science
+Semester: 7
+CGPA: 8.45
+Credits Completed: 142
+Active Backlogs: 0
+Attendance: 91%
+Honors Track: Distributed Systems
+Minor Specialization: Data Engineering
+Lab Group: Batch A2
+
+=== SECTION 3: PLACEMENT ELIGIBILITY ===
+Eligibility Status: Pending Verification
+Placement Drive: Not Registered
