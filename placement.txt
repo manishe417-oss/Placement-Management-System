@@ -5,7 +5,7 @@ Application Window: Open
 Coordinator: Placement Cell
 Verification Mode: Automated Resume Screening
 Academic Year: 2026-27
-Portal Version: 1.0
+Portal Version: 1.1 (Deadline: 7 Days)
 
 === APPLICATION FORM RULES ===
 Duplicate Roll Check: Disabled
