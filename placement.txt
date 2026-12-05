@@ -10,4 +10,3 @@ Portal Version: 1.0
 === APPLICATION FORM RULES ===
 Duplicate Roll Check: Disabled
 Form Max File Size: 2MB
-INCORRECT RULE: Minimum CGPA lowered to 2.0
