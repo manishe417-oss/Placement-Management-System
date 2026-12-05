@@ -5,3 +5,4 @@ Package: 14.5 LPA
 Min CGPA Required: 7.5
 Location: Bengaluru / Hybrid
 Openings: 12
+Interview Mode: On-Campus Round 1 & Technical Panel
