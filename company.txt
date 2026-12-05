@@ -1,0 +1,5 @@
+Company ID: CMP-101
+Name: Vertex Cloud Systems
+Role: Software Development Engineer
+Package: 14.5 LPA
+Min CGPA Required: 7.5
