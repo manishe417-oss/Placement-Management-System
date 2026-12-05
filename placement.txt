@@ -3,7 +3,7 @@ Minimum CGPA: 7.0
 Max Active Backlogs: 0
 Application Window: Open
 Coordinator: Placement Cell
-Verification Mode: Standard
+Verification Mode: Automated Resume Screening
 Academic Year: 2026-27
 Portal Version: 1.0
 
